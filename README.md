@@ -98,7 +98,7 @@ lib/
 
 Pindai kode QR dari HP Android, unduh APK, lalu pasang (izinkan "pasang dari sumber ini" bila diminta).
 
-**Video penjelasan:** [ISI tautan YouTube atau Google Drive]
+**Video penjelasan:** [https://drive.google.com/file/d/1tDslBQcYtTq5yxkBy2SKyeqHbRs5whCR/view?usp=drivesdk]
 
 ### Akun Uji
 
